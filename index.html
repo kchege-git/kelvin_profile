@@ -7,7 +7,7 @@
 <meta name="author" content="Kelvin Chege" />
 <meta name="description" content="Harvard Business School MBA graduate with experience in product management and strategy consulting. Focused on helping organizations adopt AI in practical, user-centric, value-creating ways." />
 <meta property="og:title" content="Kelvin Chege — Applied AI" />
-<meta property="og:description" content="Harvard MBA graduate with experience in product management and strategy consulting." />
+<meta property="og:description" content="Harvard MBA graduate with experience in AI product management (Amazon AGI) and strategy consulting (McKinsey)." />
 <meta property="og:type" content="website" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -117,6 +117,10 @@
 
   /* WRITING */
   .write-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .post .stack{margin-top:10px;color:var(--faint);font-size:12.5px;font-weight:500}
+  .proj-more{display:block;text-align:center;margin-top:22px;color:var(--accent);font-weight:500;font-size:15px}
+  .proj-more:hover{color:var(--ink-soft)}
   .post{padding:22px 24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);display:block;transition:transform .25s,box-shadow .25s,border-color .25s;color:inherit}
   a.post:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 20px 44px -28px rgba(14,30,58,.22)}
   .post .soon{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700}
@@ -181,7 +185,7 @@
     .hero-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
     .photo-ring{margin:0 auto}
     .skill-grid{grid-template-columns:1fr}
-    .comm-grid,.write-grid{grid-template-columns:1fr}
+    .comm-grid,.write-grid,.proj-grid{grid-template-columns:1fr}
     .job{grid-template-columns:1fr;gap:10px}
     .about-panel{padding:32px 24px}
     .edu-card{padding:20px 22px}
@@ -203,6 +207,7 @@
     <nav class="nav-links" id="navlinks">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
       <a href="#community">Community</a>
@@ -217,13 +222,13 @@
   <div class="wrap hero-grid">
     <div>
       <h1 class="hero-name">Kelvin Chege</h1>
-      <div class="hero-role">Applied AI</div>
-      <p class="lead">Harvard MBA graduate with experience in product management and strategy consulting.</p>
+      <div class="hero-role">Applied AI · Ex-McKinsey · Ex-Amazon AI</div>
+      <p class="lead">Harvard MBA graduate with experience in AI product management (Amazon AGI) and strategy consulting (McKinsey).</p>
       <div class="hero-actions">
         <a href="#experience" class="btn btn-primary">View Experience</a>
         <a href="#contact" class="btn btn-outline">Get in Touch</a>
       </div>
-      <a href="https://www.sundai.club/hacker/01007ace-fe91-419d-b368-9d3941ab247e" target="_blank" rel="noopener" class="hero-tertiary">Or see some of my AI prototypes →</a>
+      <a href="#projects" class="hero-tertiary">Or see some of my AI prototypes →</a>
     </div>
     <div>
       <div class="photo-ring">
@@ -241,7 +246,7 @@
     <div class="sec-head reveal"><h2>About Me</h2></div>
     <div class="about-panel reveal">
       <p>Harvard Business School MBA graduate and product-minded strategy operator focused on helping organizations adopt AI in practical, user-centric, value-creating ways and on devising and operationalizing category-winning strategies.</p>
-      <p>My background spans digital transformation, product and process redesign, and enterprise strategy across financial services, tech, energy, and the public sector, as well as product initiatives at consumer platforms such as <strong>Amazon</strong>.</p>
+      <p>My background spans digital transformation, product and process redesign, and enterprise strategy across financial services, tech, energy, and the public sector, as well as AI product work in <strong>Amazon's AGI organization</strong> (Alexa+).</p>
       <p>I thrive in fast-moving environments where teams are experimenting, redesigning workflows, and scaling solutions that solve real user problems.</p>
       <div class="pi-section">
         <h3 class="pi-heading">Personal Interests</h3>
@@ -270,9 +275,9 @@
           <h3>Senior Product Manager, Technical — Intern</h3>
           <div class="co">Amazon · AGI (Artificial General Intelligence)</div>
           <ul>
-            <li>Benchmarked Alexa+ against leading LLMs and wrote a PRFAQ recommending improvements to lift perceived response accuracy by <strong>200 bps</strong>.</li>
-            <li>Reduced evaluation noise by <strong>78%</strong> by redesigning human-review guidelines and implementing new technical evaluation workflows for Alexa+.</li>
-            <li>Explored novel technical solutions with engineers to improve Alexa+ factual accuracy.</li>
+            <li>Designed and led new evaluation workflows that cut answer-evaluation noise by <strong>78%</strong> (39.2% → 9.0%), enabling faster, data-driven product decisions across engineering and PM.</li>
+            <li>Built competitive benchmarks vs. leading LLMs and authored a PRFAQ quantifying a <strong>200 bps</strong> accuracy uplift and prioritized investments to improve positioning and engagement.</li>
+            <li>Explored novel technical solutions with engineers to improve Alexa+ factual accuracy, including <strong>confidence-threshold tuning and chain-of-thought reasoning</strong>.</li>
           </ul>
         </div>
       </div>
@@ -286,8 +291,9 @@
             <li>Built an interactive decision tool and dashboards for a national school-feeding program serving <strong>10M+ children</strong>; presented to global humanitarian leaders for replication.</li>
             <li>Drove an M&amp;A integration and turnaround that took a Pan-African bank from a loss-making tier-3 to a tier-2 institution with <strong>&gt;$20M profit</strong> in two years.</li>
             <li>Redesigned bank support processes and automation, delivering <strong>$200K+</strong> in recurring annual savings.</li>
+            <li>Developed a scalable operating model and cost-reduction strategy for renewable energy in low-income markets, identifying <strong>40–75%</strong> savings levers relevant to <strong>~550M people</strong>.</li>
             <li>Ran a rapid product-discovery sprint for an African tax authority — 2 prototype solutions in 6 weeks.</li>
-            <li>Shaped growth strategy for a major fintech and evaluated market entry for a global telecom.</li>
+            <li>Co-led a 5-year go-to-market plan for a leading West African fintech and shaped a global telecom's market entry into West Africa.</li>
           </ul>
         </div>
       </div>
@@ -318,6 +324,36 @@
   </div>
 </section>
 
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>AI Projects</h2></div>
+    <div class="proj-grid">
+      <a class="post reveal" href="https://huggingface.co/spaces/Kchege/career_pivot_agent" target="_blank" rel="noopener">
+        <div class="soon">Live product</div>
+        <h4>Career Pivot Agent</h4>
+        <p>An orchestrated team of 9 AI agents that scores a CV against 18 career-pivot paths, maps skill gaps, and drafts outreach, coffee-chat prep, and follow-ups from codified career-coaching playbooks.</p>
+        <div class="stack">FastAPI · Claude API · Multi-agent orchestration</div>
+        <div class="read">Try it on Hugging Face →</div>
+      </a>
+      <a class="post reveal" href="https://github.com/kchege-git/Synthesis-agent" target="_blank" rel="noopener">
+        <div class="soon">Open source</div>
+        <h4>Panel Synthesis Agent</h4>
+        <p>Turns a panel transcript or audio recording into social-ready assets — takeaway slides, quote cards, and captions. Built for the HBS Africa Business Club.</p>
+        <div class="stack">FastAPI · Claude &amp; OpenAI APIs · python-pptx</div>
+        <div class="read">View on GitHub →</div>
+      </a>
+      <a class="post reveal" href="https://github.com/kchege-git/kiva-math-tutor" target="_blank" rel="noopener">
+        <div class="soon">Open source</div>
+        <h4>KIVA Math Tutor</h4>
+        <p>A voice-avatar AI math tutor for kids — contributed simplified setup and deployment guides for the MA AI Hub × Sundai hack day.</p>
+        <div class="stack">Real-time voice · JavaScript · Docker</div>
+        <div class="read">View on GitHub →</div>
+      </a>
+    </div>
+    <a class="proj-more reveal" href="https://www.sundai.club/hacker/01007ace-fe91-419d-b368-9d3941ab247e" target="_blank" rel="noopener">More prototypes — built on Sundays at Sundai Club →</a>
+  </div>
+</section>
+
 <section id="skills">
   <div class="wrap">
     <div class="sec-head reveal"><h2>Skills &amp; Expertise</h2></div>
@@ -337,12 +373,16 @@
       <div class="skill-card reveal">
         <h3 class="sk-h">Technical skills</h3>
         <div class="sk-chips">
+          <span class="pi-chip">AI architecture design</span>
+          <span class="pi-chip">AI workflow design &amp; harnessing</span>
+          <span class="pi-chip">LLM / agents evaluation</span>
+          <span class="pi-chip">Multi-agent orchestration</span>
+          <span class="pi-chip">Prompt / Context Engineering</span>
+          <span class="pi-chip">SQL</span>
+          <span class="pi-chip">C++</span>
+          <span class="pi-chip">Matlab</span>
           <span class="pi-chip">PowerPoint</span>
           <span class="pi-chip">Microsoft Excel</span>
-          <span class="pi-chip">Prompt / Context Engineering</span>
-          <span class="pi-chip">Matlab</span>
-          <span class="pi-chip">C++</span>
-          <span class="pi-chip">SQL</span>
         </div>
       </div>
       <div class="skill-card reveal">
@@ -366,11 +406,13 @@
         <h3>Harvard Business School</h3>
         <div class="degree">Master of Business Administration — MBA</div>
         <div class="grad">Graduation: 2026</div>
+        <div class="grad">President — Chess Club · VP Knowledge — Africa Business Club · Member: AI Club, Tech Club &amp; Social Enterprise Club · CPD Student Advisor</div>
       </div>
       <div class="edu-card reveal">
         <h3>Jomo Kenyatta University of Agriculture and Technology</h3>
         <div class="degree">BSc, Electrical &amp; Electronic Engineering — First Class Honors</div>
         <div class="grad">Graduation: 2019</div>
+        <div class="grad">National University Chess Champion · Elected Student Leader, Electrical &amp; Electronic Engineering · Sportsman of the Year</div>
       </div>
       <div class="edu-card reveal">
         <h3>Alliance High School</h3>
@@ -417,7 +459,7 @@
     <div class="contact-grid">
       <div class="reveal">
         <h3 class="contact-info-h">Contact Information</h3>
-        <p class="contact-info-p">Reach out if you're interested in connecting about product management or growth roles at startups.</p>
+        <p class="contact-info-p">Reach out if you're interested in connecting about AI product, AI transformation, or strategy roles.</p>
         <div class="contact-items">
           <a class="c-item" href="mailto:chege.k.mwangi@gmail.com">
             <div class="c-ic">✉</div>
